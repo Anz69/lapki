@@ -1,0 +1,75 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+@source '../**/*.vue';
+
+@theme {
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-jp: 'Noto Sans JP', ui-sans-serif, system-ui, sans-serif;
+    --color-brand-pink: #f3bec7;
+}
+
+body {
+    font-family: var(--font-sans), sans-serif;
+    min-height: 100dvh;
+}
+
+.font-jp {
+    font-family: var(--font-jp), ui-sans-serif, system-ui, sans-serif;
+}
+
+*::webkit-scrollbar {
+    display: none;
+    background: transparent;
+}
+
+*::webkit-scrollbar-track {
+    display: none;
+    background: transparent;
+    width: 0;
+    height: 0;
+    opacity: 0;
+}
+
+*::webkit-scrollbar-thumb {
+    display: none;
+    background: transparent;
+    width: 0;
+    height: 0;
+    opacity: 0;
+}
+
+*::-webkit-scrollbar {
+    display: none;
+    background: transparent;
+    width: 0;
+    height: 0;
+    opacity: 0;
+}   
+
+*::-webkit-scrollbar-track {
+    display: none;
+    background: transparent;
+    width: 0;
+    height: 0;
+    opacity: 0;
+}
+
+*::-webkit-scrollbar-thumb {
+    display: none;
+    background: transparent;
+    width: 0;
+    height: 0;
+    opacity: 0;
+}       
+*::-webkit-scrollbar-corner {
+    display: none;
+    background: transparent;
+    width: 0;
+    height: 0;
+    opacity: 0;
+}
